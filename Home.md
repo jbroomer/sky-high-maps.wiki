@@ -1,4 +1,4 @@
-## # Back End Set Up
+### Back End Set Up
 
 To host the back end routing we used a wrapper to OSM called Open Source Routing Machine : https://github.com/Project-OSRM/osrm-backend
 This came with built in algorithms, but the edge weights needed to be rewritten to account for elevation.
